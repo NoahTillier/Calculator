@@ -1,0 +1,62 @@
+/* styles.css */
+body{
+    background-color: darkslategrey;
+    color : white;
+}
+
+.calculator{
+    display : flex;
+    flex-direction : column;
+    margin : 1em;
+    background-color:#2F5D50;
+}
+
+.display{
+    padding : 1em;
+    margin : 0.25rem;
+    margin-top:1rem;
+    margin-bottom:1rem;
+    background-color: #eef5f5;
+    border-radius: 10px;
+}
+
+.numbers{
+    display : flex;
+    flex-direction : column;
+    justify-content: space-between;
+}
+
+/*formats the number buttons*/
+.numbers div{
+    text-align : center;
+    display : flex;
+    flex-direction : row;
+    justify-content : space-evenly;
+    align-items : center;
+}
+
+button{
+    color : white;
+    padding : 1em;
+    padding-left: 2em;
+    padding-right: 2em;
+    background-color : #008080;
+    border-radius : 20px;
+    border-color : transparent;
+    margin : 0.25rem;
+    font-size : clamp(1rem, 0.25vw, 2rem);
+}
+
+.buttonLayout{
+    display : flex;
+    flex-direction: row;
+}
+
+.operations{
+    display : flex;
+    flex-direction : column;
+}
+
+button:hover {
+    background-color: #006666;
+}
