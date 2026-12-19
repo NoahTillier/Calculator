@@ -1,6 +1,6 @@
 /* styles.css */
 body{
-    background-color: darkslategrey;
+    background-color : darkslategrey;
     color : white;
 }
 
@@ -8,8 +8,8 @@ body{
     background-color:#2F5D50;
     display : flex;
     flex-direction : column;
-    justify-content :space-around;
-    margin : 1em;
+    justify-content : space-around;
+    margin : 1rem;
     max-width : 100%;
     max-height: 100%;
     width: 16rem;
@@ -19,8 +19,8 @@ body{
 }
 
 .display{
-    background-color: #eef5f5;
-    border-radius: 0.75rem;
+    background-color : #eef5f5;
+    border-radius : 0.75rem;
     flex : 1;
     margin : 0.25rem;
     margin-top : 1rem;
@@ -29,22 +29,22 @@ body{
 
 .buttonLayout{
     display : flex;
-    flex-direction: row;
+    flex-direction : row;
     flex : 4;
 }
 
 .numbers{
     display : flex;
     flex-direction : column;
-    justify-content: space-between;
-    flex: 3;
+    justify-content : space-between;
+    flex : 3;
 }
 
 
 .operations{
     display : flex;
     flex-direction : column;
-    flex:1;
+    flex : 1;
 }
 
 /*formats the number buttons*/
@@ -70,5 +70,5 @@ button{
 }
 
 button:hover {
-    background-color: #006666;
+    background-color : #006666;
 }
