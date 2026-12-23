@@ -25,6 +25,7 @@ body{
     margin : 0.25rem;
     margin-top : 1rem;
     margin-bottom : 1rem;
+    container-type : size;
 }
 
 .buttonLayout{
@@ -71,4 +72,11 @@ button{
 
 button:hover {
     background-color : #006666;
+}
+
+.calculatorText{
+    color : #006666;
+    text-align : right;
+    margin : 0.5rem;
+    font-size: 66cqh;
 }
