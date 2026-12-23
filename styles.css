@@ -80,3 +80,8 @@ button:hover {
     margin : 0.5rem;
     font-size: 66cqh;
 }
+
+.equals {
+    display : flex;
+    flex : 1;
+}
